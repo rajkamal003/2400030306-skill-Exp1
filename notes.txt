@@ -1,0 +1,26 @@
+Skill-1: Git Version Control
+
+Commands used in this project:
+
+1. Initialize repository
+git init
+
+2. Configure user
+git config --global user.name "Student"
+git config --global user.email "student@email.com"
+
+3. Check status
+git status
+
+4. Add files
+git add main.java notes.txt
+
+5. Commit files
+git commit -m "Initial commit"
+
+6. Create branch
+git checkout -b feature-update
+
+7. Merge branch
+git checkout main
+git merge feature-update
