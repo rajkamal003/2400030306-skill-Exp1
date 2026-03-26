@@ -1,0 +1,17 @@
+SKILL-1: GIT VERSION CONTROL
+
+Introduction:
+Git is a distributed version control system used to track changes in files and collaborate with multiple developers.
+
+Steps Performed:
+1. Created project folder
+2. Initialized Git repository using git init
+3. Configured username and email
+4. Created files main.java and notes.txt
+5. Added files to staging using git add
+6. Committed files using git commit
+7. Created branches feature-update and bug-fix
+8. Merged branches into main branch
+
+Result:
+Git repository was successfully created, files were tracked and committed, branches were created and merged successfully.
